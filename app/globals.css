@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-grafite text-offwhite font-inter antialiased;
+  }
+}
+
+@layer components {
+  .section-dark {
+    @apply bg-grafite text-offwhite;
+  }
+
+  .section-light {
+    @apply bg-offwhite text-grafite;
+  }
+
+  .container-x {
+    @apply mx-auto w-full max-w-content px-6 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply text-dourado text-xs sm:text-sm font-inter font-semibold uppercase tracking-[0.2em];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dourado px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-grafite transition-colors duration-300 animate-pulse-glow hover:bg-offwhite hover:animate-none;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-offwhite/25 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-offwhite transition-colors duration-300 hover:border-dourado hover:text-dourado;
+  }
+
+  /* Fade-in + slide-up utility driven by the useInView hook */
+  .reveal {
+    @apply opacity-0 translate-y-4 transition-all duration-700 ease-out;
+  }
+
+  .reveal-visible {
+    @apply opacity-100 translate-y-0;
+  }
+
+  /* Fade-in + scale-up variant, used for card grids */
+  .reveal-scale {
+    @apply opacity-0 translate-y-3 scale-95 transition-all duration-500 ease-out;
+  }
+
+  .reveal-scale-visible {
+    @apply opacity-100 translate-y-0 scale-100;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

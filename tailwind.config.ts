@@ -1,0 +1,41 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./app/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        grafite: "#0F1822",
+        offwhite: "#F7F7F8",
+        dourado: "#C9A86A",
+      },
+      fontFamily: {
+        sora: ["var(--font-sora)", "sans-serif"],
+        inter: ["var(--font-inter)", "sans-serif"],
+      },
+      maxWidth: {
+        content: "1280px",
+      },
+      keyframes: {
+        "pulse-glow": {
+          "0%, 100%": { boxShadow: "0 0 0 0 rgba(201,168,106,0.45)" },
+          "50%": { boxShadow: "0 0 0 14px rgba(201,168,106,0)" },
+        },
+        "pulse-glow-green": {
+          "0%, 100%": { boxShadow: "0 0 0 0 rgba(37,211,102,0.55)" },
+          "50%": { boxShadow: "0 0 0 14px rgba(37,211,102,0)" },
+        },
+      },
+      animation: {
+        "pulse-glow": "pulse-glow 2.4s cubic-bezier(0.4,0,0.6,1) infinite",
+        "pulse-glow-green": "pulse-glow-green 2.4s cubic-bezier(0.4,0,0.6,1) infinite",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
