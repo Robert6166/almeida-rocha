@@ -28,10 +28,15 @@ const config: Config = {
           "0%, 100%": { boxShadow: "0 0 0 0 rgba(37,211,102,0.55)" },
           "50%": { boxShadow: "0 0 0 14px rgba(37,211,102,0)" },
         },
+        seesaw: {
+          "0%, 100%": { transform: "rotate(-4deg)" },
+          "50%": { transform: "rotate(4deg)" },
+        },
       },
       animation: {
         "pulse-glow": "pulse-glow 2.4s cubic-bezier(0.4,0,0.6,1) infinite",
         "pulse-glow-green": "pulse-glow-green 2.4s cubic-bezier(0.4,0,0.6,1) infinite",
+        seesaw: "seesaw 5s ease-in-out infinite",
       },
     },
   },

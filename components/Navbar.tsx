@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import BalanceMark from "@/components/BalanceMark";
 
 const NAV_LINKS = [
   { label: "Início", href: "#inicio" },
@@ -18,8 +19,9 @@ export default function Navbar() {
         className="mx-auto flex w-full max-w-content items-center justify-between rounded-full border border-white/10 bg-grafite/90 px-5 py-3 shadow-lg shadow-black/20 backdrop-blur-md sm:px-6"
         aria-label="Navegação principal"
       >
-        <a href="#inicio" className="shrink-0 font-sora text-lg font-light tracking-wide text-offwhite">
-          Almeida <span className="text-dourado">&amp;</span> Rocha
+        <a href="#inicio" className="flex shrink-0 items-center gap-3 font-sora text-lg font-light tracking-wide text-offwhite">
+          <BalanceMark />
+          Almeida <span className="font-bold text-dourado">&amp;</span> Rocha
         </a>
 
         <ul className="hidden items-center gap-8 md:flex">
@@ -37,7 +39,7 @@ export default function Navbar() {
 
         <a
           href="#contato"
-          className="hidden shrink-0 rounded-full bg-dourado px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-grafite transition-colors duration-300 hover:bg-offwhite md:inline-flex"
+          className="clip-corner hidden shrink-0 bg-dourado px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-grafite transition-colors duration-300 hover:bg-offwhite md:inline-flex"
         >
           Fale com um advogado
         </a>

@@ -10,6 +10,28 @@
   body {
     @apply bg-grafite text-offwhite font-inter antialiased;
   }
+
+  a, button {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dourado focus-visible:ring-offset-2 focus-visible:ring-offset-grafite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal, .reveal-scale {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @layer components {
@@ -29,17 +51,30 @@
     @apply text-dourado text-xs sm:text-sm font-inter font-semibold uppercase tracking-[0.2em];
   }
 
+  /* Clipped corner: a small stamped/sealed notch on one corner — the
+     firm's "weight" motif rendered in shape instead of type. Used on
+     CTAs and cards in place of generic rounded-full / rounded-2xl. */
+  .clip-corner {
+    clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%, 0 14px);
+  }
+
+  .clip-corner-lg {
+    clip-path: polygon(28px 0, 100% 0, 100% 100%, 0 100%, 0 28px);
+  }
+
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-dourado px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-grafite transition-colors duration-300 animate-pulse-glow hover:bg-offwhite hover:animate-none;
+    @apply clip-corner inline-flex items-center justify-center gap-2 bg-dourado px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-grafite transition-colors duration-300 animate-pulse-glow hover:bg-offwhite hover:animate-none;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-offwhite/25 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-offwhite transition-colors duration-300 hover:border-dourado hover:text-dourado;
+    @apply clip-corner inline-flex items-center justify-center gap-2 border border-offwhite/25 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-offwhite transition-colors duration-300 hover:border-dourado hover:text-dourado;
   }
 
   /* Fade-in + slide-up utility driven by the useInView hook */
   .reveal {
-    @apply opacity-0 translate-y-4 transition-all duration-700 ease-out;
+    @apply opacity-0 translate-y-4 ease-out;
+    transition-property: opacity, transform;
+    transition-duration: 700ms;
   }
 
   .reveal-visible {
@@ -48,7 +83,9 @@
 
   /* Fade-in + scale-up variant, used for card grids */
   .reveal-scale {
-    @apply opacity-0 translate-y-3 scale-95 transition-all duration-500 ease-out;
+    @apply opacity-0 translate-y-3 scale-95 ease-out;
+    transition-property: opacity, transform;
+    transition-duration: 500ms;
   }
 
   .reveal-scale-visible {

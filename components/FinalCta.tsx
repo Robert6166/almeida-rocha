@@ -6,7 +6,7 @@ export default function FinalCta() {
       <div className="container-x flex flex-col items-center text-center">
         <FadeIn>
           <h2 className="max-w-2xl font-sora text-3xl font-light leading-tight tracking-wide sm:text-5xl">
-            Sua causa não pode esperar.
+            Sua causa não pode <span className="font-bold text-dourado">esperar</span>.
           </h2>
         </FadeIn>
 

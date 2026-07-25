@@ -39,6 +39,15 @@ function useAnimatedCounter(target: number, active: boolean) {
 
   useEffect(() => {
     if (!active) return;
+
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    if (prefersReducedMotion) {
+      setValue(target);
+      return;
+    }
+
     let frame: number;
     const duration = 900;
     const start = performance.now();
@@ -92,7 +101,7 @@ export default function ResultsSticky() {
             </FadeIn>
             <FadeIn delay={100}>
               <h2 className="max-w-xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
-                Números que refletem consistência, não coincidência
+                Números que refletem <span className="font-bold">consistência</span>, não coincidência
               </h2>
             </FadeIn>
 
@@ -107,7 +116,7 @@ export default function ResultsSticky() {
                   className="flex min-h-[1px] flex-col justify-center"
                 >
                   <FadeIn>
-                    <span className="font-sora text-sm font-light text-dourado">
+                    <span className="font-sora text-sm font-bold text-dourado">
                       {String(index + 1).padStart(2, "0")} /{" "}
                       {String(RESULTS.length).padStart(2, "0")}
                     </span>
@@ -125,12 +134,15 @@ export default function ResultsSticky() {
 
           {/* Right column: sticky counter card on desktop, static on mobile */}
           <div className="lg:sticky lg:top-28 lg:h-fit">
-            <div className="rounded-3xl border border-grafite/10 bg-grafite p-10 text-offwhite sm:p-14">
+            <div className="clip-corner-lg border border-grafite/10 bg-grafite p-10 text-offwhite sm:p-14">
               <span className="font-sora text-xs font-light uppercase tracking-[0.3em] text-dourado">
                 {String(activeIndex + 1).padStart(2, "0")} /{" "}
                 {String(RESULTS.length).padStart(2, "0")}
               </span>
-              <div className="mt-6 font-sora text-6xl font-light tabular-nums tracking-tight sm:text-7xl">
+              <div
+                className="mt-6 font-sora text-6xl font-bold tabular-nums tracking-tight sm:text-7xl"
+                aria-live="polite"
+              >
                 {counter}
                 <span className="text-dourado">{active.suffix}</span>
               </div>

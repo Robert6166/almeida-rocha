@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Sora, Inter } from "next/font/google";
 import "./globals.css";
 
 const sora = Sora({
   subsets: ["latin"],
-  weight: ["300", "400", "600"],
+  weight: ["300", "400", "600", "700"],
   variable: "--font-sora",
   display: "swap",
 });
@@ -17,9 +17,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Almeida & Rocha Advogados | Advocacia Empresarial, Cível e Trabalhista",
+  title: "Almeida & Rocha Advogados | Advocacia Empresarial, Civil e Trabalhista",
   description:
-    "Escritório de advocacia com presença institucional e atendimento personalizado. Atuação em Direito Empresarial, Cível, Trabalhista e Família e Sucessões.",
+    "Escritório de advocacia com presença institucional e atendimento personalizado. Atuação em Direito Empresarial, Civil, Trabalhista e Família e Sucessões.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0F1822",
 };
 
 export default function RootLayout({

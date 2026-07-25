@@ -3,7 +3,7 @@ const FOOTER_COLUMNS = [
     title: "Áreas de Atuação",
     links: [
       { label: "Direito Empresarial", href: "#areas-de-atuacao" },
-      { label: "Direito Cível", href: "#areas-de-atuacao" },
+      { label: "Direito Civil", href: "#areas-de-atuacao" },
       { label: "Direito Trabalhista", href: "#areas-de-atuacao" },
       { label: "Família e Sucessões", href: "#areas-de-atuacao" },
     ],

@@ -16,7 +16,7 @@ const AREAS = [
     ),
   },
   {
-    title: "Direito Cível",
+    title: "Direito Civil",
     description:
       "Contratos, responsabilidade civil e defesa de patrimônio com segurança jurídica.",
     image: "/images/areas/civel.jpg",
@@ -65,14 +65,14 @@ export default function PracticeAreas() {
         </FadeIn>
         <FadeIn delay={100}>
           <h2 className="max-w-2xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
-            Áreas de atuação
+            Áreas de <span className="font-bold">atuação</span>
           </h2>
         </FadeIn>
 
         <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {AREAS.map((area, index) => (
             <FadeIn key={area.title} delay={index * 100} variant="scale">
-              <div className="group h-full overflow-hidden rounded-2xl border border-grafite/10 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
+              <div className="clip-corner-lg group h-full overflow-hidden border border-grafite/10 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src={area.image}
@@ -89,6 +89,7 @@ export default function PracticeAreas() {
                       viewBox="0 0 24 24"
                       stroke="currentColor"
                       strokeWidth={1.5}
+                      aria-hidden="true"
                     >
                       {area.icon}
                     </svg>

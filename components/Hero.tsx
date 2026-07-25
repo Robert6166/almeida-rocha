@@ -42,14 +42,14 @@ export default function Hero() {
         <div className="max-w-3xl">
           <FadeIn>
             <p className="eyebrow mb-6">
-              Advocacia Empresarial · Cível · Trabalhista
+              Advocacia Empresarial · Civil · Trabalhista
             </p>
           </FadeIn>
 
           <FadeIn delay={100}>
-            <h1 className="font-sora text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
+            <h1 className="text-balance font-sora text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
               Escritório que aparece pequeno negocia pequeno. Sua causa
-              merece quem a defende com <span className="text-dourado">peso</span>.
+              merece quem a defende com <span className="font-bold text-dourado">peso</span>.
             </h1>
           </FadeIn>
 
