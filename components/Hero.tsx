@@ -1,5 +1,29 @@
+"use client";
+
 import Image from "next/image";
 import FadeIn from "@/components/FadeIn";
+import { WordReveal } from "@/components/WordReveal";
+import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
+import { CONTACT } from "@/lib/contact";
+
+const STATS = [
+  { value: 12, suffix: "+", label: "anos de atuação" },
+  { value: 300, suffix: "+", label: "clientes atendidos" },
+  { value: 5, suffix: ".0", label: "avaliação no Google" },
+];
+
+function Stat({ value, suffix, label }: (typeof STATS)[number]) {
+  const counter = useAnimatedCounter(value, true);
+  return (
+    <div>
+      <div className="font-sora text-3xl font-bold text-offwhite sm:text-4xl">
+        {counter}
+        <span className="text-dourado">{suffix}</span>
+      </div>
+      <p className="mt-1 text-xs text-offwhite/60 sm:text-sm">{label}</p>
+    </div>
+  );
+}
 
 export default function Hero() {
   return (
@@ -7,7 +31,6 @@ export default function Hero() {
       id="inicio"
       className="section-dark relative flex min-h-screen items-center overflow-hidden pt-32 pb-20"
     >
-      {/* Background photo */}
       <div className="absolute inset-0">
         <Image
           src="/images/hero/hero-bg.jpg"
@@ -19,7 +42,6 @@ export default function Hero() {
         />
       </div>
 
-      {/* Legibility gradient over the photo */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -29,7 +51,6 @@ export default function Hero() {
         aria-hidden="true"
       />
 
-      {/* Film grain */}
       <svg className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.05]" aria-hidden="true">
         <filter id="hero-grain">
           <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
@@ -41,31 +62,39 @@ export default function Hero() {
       <div className="container-x relative">
         <div className="max-w-3xl">
           <FadeIn>
-            <p className="eyebrow mb-6">
-              Advocacia Empresarial · Civil · Trabalhista
-            </p>
+            <p className="eyebrow mb-6">Advocacia Cível · Trabalhista · Família</p>
           </FadeIn>
 
-          <FadeIn delay={100}>
-            <h1 className="text-balance font-sora text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
-              Escritório que aparece pequeno negocia pequeno. Sua causa
-              merece quem a defende com <span className="font-bold text-dourado">peso</span>.
-            </h1>
-          </FadeIn>
+          <h1 className="text-balance font-sora text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
+            <WordReveal text="Assessoria jurídica que resolve com" />{" "}
+            <WordReveal text="clareza e transparência" className="font-bold text-dourado" delay={0.3} />
+          </h1>
 
           <FadeIn delay={200}>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-offwhite/70 sm:text-lg">
-              Presença institucional consolidada, atendimento personalizado
-              em cada etapa do processo e resposta rápida às demandas do seu
-              negócio ou da sua família.
+              Atendimento próximo, linguagem acessível e acompanhamento
+              constante em cada etapa do seu processo.
             </p>
           </FadeIn>
 
           <FadeIn delay={300}>
             <div className="mt-10">
-              <a href="#contato" className="btn-primary">
-                Agendar consulta
+              <a
+                href={`https://wa.me/${CONTACT.whatsappNumber}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                Fale agora com um advogado
               </a>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={400}>
+            <div className="mt-14 flex flex-wrap gap-10 border-t border-white/10 pt-8 sm:gap-14">
+              {STATS.map((stat) => (
+                <Stat key={stat.label} {...stat} />
+              ))}
             </div>
           </FadeIn>
         </div>

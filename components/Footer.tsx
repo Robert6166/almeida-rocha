@@ -1,18 +1,18 @@
+import { CONTACT, LAWYER } from "@/lib/contact";
+
 const FOOTER_COLUMNS = [
   {
     title: "Áreas de Atuação",
     links: [
-      { label: "Direito Empresarial", href: "#areas-de-atuacao" },
-      { label: "Direito Civil", href: "#areas-de-atuacao" },
       { label: "Direito Trabalhista", href: "#areas-de-atuacao" },
-      { label: "Família e Sucessões", href: "#areas-de-atuacao" },
+      { label: "Direito Cível", href: "#areas-de-atuacao" },
+      { label: "Direito de Família", href: "#areas-de-atuacao" },
     ],
   },
   {
     title: "Escritório",
     links: [
       { label: "Sobre nós", href: "#escritorio" },
-      { label: "Resultados", href: "#escritorio" },
       { label: "Contato", href: "#contato" },
     ],
   },
@@ -38,10 +38,10 @@ export default function Footer() {
               </span>
             </p>
             <div className="mt-5 space-y-1.5 text-sm text-offwhite/60">
-              <p>OAB/SP nº 000.000</p>
-              <p>Av. Paulista, 1000 — 12º andar, São Paulo/SP</p>
-              <p>(11) 4002-8922</p>
-              <p>contato@almeidarocha.adv.br</p>
+              <p>OAB/GO nº {LAWYER.oabNumber}</p>
+              <p>{CONTACT.address}</p>
+              <p>{CONTACT.whatsappDisplay}</p>
+              <p>{CONTACT.email}</p>
             </div>
           </div>
 

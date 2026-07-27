@@ -1,4 +1,5 @@
 import FadeIn from "@/components/FadeIn";
+import { CONTACT } from "@/lib/contact";
 
 export default function FinalCta() {
   return (
@@ -6,29 +7,26 @@ export default function FinalCta() {
       <div className="container-x flex flex-col items-center text-center">
         <FadeIn>
           <h2 className="max-w-2xl font-sora text-3xl font-light leading-tight tracking-wide sm:text-5xl">
-            Sua causa não pode <span className="font-bold text-dourado">esperar</span>.
+            Ainda com <span className="font-bold text-dourado">dúvidas</span>{" "}
+            sobre seu caso?
           </h2>
         </FadeIn>
 
         <FadeIn delay={100}>
           <p className="mt-5 max-w-lg text-sm leading-relaxed text-offwhite/65 sm:text-base">
-            Fale agora com a nossa equipe e entenda como podemos atuar no
-            seu caso com a atenção que ele merece.
+            Entre em contato e receba uma orientação inicial sem compromisso.
           </p>
         </FadeIn>
 
         <FadeIn delay={200}>
-          <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
+          <div className="mt-10">
             <a
-              href="https://wa.me/5511999999999"
+              href={`https://wa.me/${CONTACT.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
             >
               Falar no WhatsApp
-            </a>
-            <a href="tel:+551140028922" className="btn-outline">
-              (11) 4002-8922
             </a>
           </div>
         </FadeIn>

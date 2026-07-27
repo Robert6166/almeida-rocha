@@ -19,6 +19,11 @@ const config: Config = {
       maxWidth: {
         content: "1280px",
       },
+      transitionTimingFunction: {
+        premium: "cubic-bezier(0.16, 1.08, 0.38, 0.98)",
+        hover: "cubic-bezier(0.26, 1.04, 0.54, 1)",
+        "out-sharp": "cubic-bezier(0.77, 0, 0.175, 1)",
+      },
       keyframes: {
         "pulse-glow": {
           "0%, 100%": { boxShadow: "0 0 0 0 rgba(201,168,106,0.45)" },

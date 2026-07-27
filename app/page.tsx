@@ -1,8 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import PracticeAreas from "@/components/PracticeAreas";
+import { InlineCta } from "@/components/InlineCta";
 import AboutSticky from "@/components/AboutSticky";
-import ResultsSticky from "@/components/ResultsSticky";
+import PracticeAreas from "@/components/PracticeAreas";
 import Testimonials from "@/components/Testimonials";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
@@ -14,10 +14,24 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <PracticeAreas />
+        <InlineCta
+          text="Tire suas dúvidas sem compromisso"
+          cta="Fale no WhatsApp"
+          tone="dark"
+        />
         <AboutSticky />
-        <ResultsSticky />
+        <InlineCta
+          text="Atendimento rápido e sem burocracia"
+          cta="Chamar agora"
+          tone="light"
+        />
+        <PracticeAreas />
         <Testimonials />
+        <InlineCta
+          text="Está com uma dúvida jurídica? Fale direto com o escritório"
+          cta="Falar no WhatsApp"
+          tone="dark"
+        />
         <FinalCta />
       </main>
       <Footer />

@@ -1,37 +1,12 @@
 import Image from "next/image";
 import FadeIn from "@/components/FadeIn";
+import { SectionBlob } from "@/components/SectionBlob";
 
 const AREAS = [
   {
-    title: "Direito Empresarial",
-    description:
-      "Estruturação societária, contratos e prevenção de riscos para o seu negócio.",
-    image: "/images/areas/empresarial.jpg",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 11h.01M15 11h.01M9 15h.01M15 15h.01"
-      />
-    ),
-  },
-  {
-    title: "Direito Civil",
-    description:
-      "Contratos, responsabilidade civil e defesa de patrimônio com segurança jurídica.",
-    image: "/images/areas/civel.jpg",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M12 3v18M5 7l-3 6a4 4 0 0 0 8 0l-3-6zM19 7l-3 6a4 4 0 0 0 8 0l-3-6zM5 7h14M9 21h6"
-      />
-    ),
-  },
-  {
     title: "Direito Trabalhista",
     description:
-      "Consultoria preventiva e defesa em ações trabalhistas para empresas e empregados.",
+      "Orientação em questões de rescisão, verbas trabalhistas e ações contra irregularidades no vínculo empregatício.",
     image: "/images/areas/trabalhista.jpg",
     icon: (
       <path
@@ -42,9 +17,22 @@ const AREAS = [
     ),
   },
   {
-    title: "Família e Sucessões",
+    title: "Direito Cível",
     description:
-      "Planejamento sucessório, inventários e questões de família com discrição e cuidado.",
+      "Suporte em contratos, cobranças, indenizações e questões patrimoniais do dia a dia.",
+    image: "/images/areas/civel.jpg",
+    icon: (
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M12 3v18M5 7l-3 6a4 4 0 0 0 8 0l-3-6zM19 7l-3 6a4 4 0 0 0 8 0l-3-6zM5 7h14M9 21h6"
+      />
+    ),
+  },
+  {
+    title: "Direito de Família",
+    description:
+      "Acompanhamento em divórcio, pensão alimentícia e guarda, com atenção ao momento delicado de cada cliente.",
     image: "/images/areas/familia.jpg",
     icon: (
       <path
@@ -59,17 +47,18 @@ const AREAS = [
 export default function PracticeAreas() {
   return (
     <section id="areas-de-atuacao" className="section-light py-24 sm:py-32">
-      <div className="container-x">
+      <div className="container-x relative">
+        <SectionBlob className="-left-10 -top-10 h-72 w-72 blur-2xl" />
         <FadeIn>
-          <p className="eyebrow mb-4 text-dourado">O que fazemos</p>
+          <p className="relative eyebrow mb-4 text-dourado">O que fazemos</p>
         </FadeIn>
         <FadeIn delay={100}>
-          <h2 className="max-w-2xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
-            Áreas de <span className="font-bold">atuação</span>
+          <h2 className="relative max-w-2xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
+            Como podemos <span className="font-bold">ajudar</span>
           </h2>
         </FadeIn>
 
-        <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {AREAS.map((area, index) => (
             <FadeIn key={area.title} delay={index * 100} variant="scale">
               <div className="clip-corner-lg group h-full overflow-hidden border border-grafite/10 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
@@ -78,7 +67,7 @@ export default function PracticeAreas() {
                     src={area.image}
                     alt={area.title}
                     fill
-                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-grafite/80 via-grafite/10 to-transparent" />
