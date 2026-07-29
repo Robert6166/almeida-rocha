@@ -17,7 +17,7 @@ const AREAS = [
     ),
   },
   {
-    title: "Direito Cível",
+    title: "Direito Cívil",
     description:
       "Suporte em contratos, cobranças, indenizações e questões patrimoniais do dia a dia.",
     image: "/images/areas/civel.jpg",
@@ -53,7 +53,7 @@ export default function PracticeAreas() {
           <p className="relative eyebrow mb-4 text-dourado">O que fazemos</p>
         </FadeIn>
         <FadeIn delay={100}>
-          <h2 className="relative max-w-2xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
+          <h2 className="relative max-w-2xl font-display text-2xl font-light leading-tight tracking-wide sm:text-4xl">
             Como podemos <span className="font-bold">ajudar</span>
           </h2>
         </FadeIn>
@@ -85,7 +85,7 @@ export default function PracticeAreas() {
                   </span>
                 </div>
                 <div className="p-7">
-                  <h3 className="font-sora text-lg font-normal tracking-wide">
+                  <h3 className="font-display text-lg font-normal tracking-wide">
                     {area.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-grafite/65">

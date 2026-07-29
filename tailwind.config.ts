@@ -13,7 +13,7 @@ const config: Config = {
         dourado: "#C9A86A",
       },
       fontFamily: {
-        sora: ["var(--font-sora)", "sans-serif"],
+        display: ["var(--font-playfair)", "serif"],
         inter: ["var(--font-inter)", "sans-serif"],
       },
       maxWidth: {

@@ -9,7 +9,7 @@ export const CONTACT = {
 // responsável antes de publicar o site.
 export const LAWYER = {
   name: "Dr. Rafael Almeida Rocha",
-  area: "Direito Trabalhista e Cível",
+  area: "Direito Trabalhista e Cívil",
   yearsOfPractice: "12",
   university: "Universidade Federal de Goiás (UFG)",
   oabNumber: "123.456",

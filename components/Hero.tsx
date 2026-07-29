@@ -16,7 +16,7 @@ function Stat({ value, suffix, label }: (typeof STATS)[number]) {
   const counter = useAnimatedCounter(value, true);
   return (
     <div>
-      <div className="font-sora text-3xl font-bold text-offwhite sm:text-4xl">
+      <div className="font-display text-3xl font-bold text-offwhite sm:text-4xl">
         {counter}
         <span className="text-dourado">{suffix}</span>
       </div>
@@ -32,13 +32,23 @@ export default function Hero() {
       className="section-dark relative flex min-h-screen items-center overflow-hidden pt-32 pb-20"
     >
       <div className="absolute inset-0">
+        {/* Mobile */}
         <Image
-          src="/images/hero/hero-bg.jpg"
+          src="/images/hero/hero-mobile.png"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[65%_center] lg:object-center"
+          className="object-cover object-center lg:hidden"
+        />
+        {/* Desktop */}
+        <Image
+          src="/images/hero/hero-desktop.png"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="hidden object-cover object-center lg:block"
         />
       </div>
 
@@ -62,10 +72,10 @@ export default function Hero() {
       <div className="container-x relative">
         <div className="max-w-3xl">
           <FadeIn>
-            <p className="eyebrow mb-6">Advocacia Cível · Trabalhista · Família</p>
+            <p className="eyebrow mb-6">Advocacia Cívil · Trabalhista · Família</p>
           </FadeIn>
 
-          <h1 className="text-balance font-sora text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
+          <h1 className="text-balance font-display text-3xl font-light leading-tight tracking-wide text-offwhite sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.1]">
             <WordReveal text="Assessoria jurídica que resolve com" />{" "}
             <WordReveal text="clareza e transparência" className="font-bold text-dourado" delay={0.3} />
           </h1>

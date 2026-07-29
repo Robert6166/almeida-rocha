@@ -5,7 +5,7 @@ const FOOTER_COLUMNS = [
     title: "Áreas de Atuação",
     links: [
       { label: "Direito Trabalhista", href: "#areas-de-atuacao" },
-      { label: "Direito Cível", href: "#areas-de-atuacao" },
+      { label: "Direito Cívil", href: "#areas-de-atuacao" },
       { label: "Direito de Família", href: "#areas-de-atuacao" },
     ],
   },
@@ -31,7 +31,7 @@ export default function Footer() {
       <div className="container-x">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
-            <p className="font-sora text-lg font-light tracking-wide text-offwhite">
+            <p className="font-display text-lg font-light tracking-wide text-offwhite">
               Almeida <span className="text-dourado">&amp;</span> Rocha
               <span className="block text-xs font-inter font-normal tracking-normal text-offwhite/50">
                 Advogados Associados

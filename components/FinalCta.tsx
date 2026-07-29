@@ -6,7 +6,7 @@ export default function FinalCta() {
     <section id="contato" className="section-dark py-24 sm:py-32">
       <div className="container-x flex flex-col items-center text-center">
         <FadeIn>
-          <h2 className="max-w-2xl font-sora text-3xl font-light leading-tight tracking-wide sm:text-5xl">
+          <h2 className="max-w-2xl font-display text-3xl font-light leading-tight tracking-wide sm:text-5xl">
             Ainda com <span className="font-bold text-dourado">dúvidas</span>{" "}
             sobre seu caso?
           </h2>

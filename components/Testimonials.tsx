@@ -25,7 +25,7 @@ export default function Testimonials() {
           <p className="relative eyebrow mb-4">Depoimentos</p>
         </FadeIn>
         <FadeIn delay={100}>
-          <h2 className="relative max-w-xl font-sora text-2xl font-light leading-tight tracking-wide sm:text-4xl">
+          <h2 className="relative max-w-xl font-display text-2xl font-light leading-tight tracking-wide sm:text-4xl">
             O que dizem sobre o <span className="font-bold">atendimento</span>
           </h2>
         </FadeIn>

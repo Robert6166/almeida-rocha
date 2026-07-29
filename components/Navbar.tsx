@@ -19,7 +19,7 @@ export default function Navbar() {
         className="mx-auto flex w-full max-w-content items-center justify-between rounded-full border border-white/10 bg-grafite/90 px-5 py-3 shadow-lg shadow-black/20 backdrop-blur-md sm:px-6"
         aria-label="Navegação principal"
       >
-        <a href="#inicio" className="flex shrink-0 items-center gap-3 font-sora text-lg font-light tracking-wide text-offwhite">
+        <a href="#inicio" className="flex shrink-0 items-center gap-3 font-display text-lg font-light tracking-wide text-offwhite">
           <BalanceMark />
           Almeida <span className="font-bold text-dourado">&amp;</span> Rocha
         </a>

@@ -23,8 +23,8 @@ export function InlineCta({
           <p
             className={
               tone === "dark"
-                ? "font-sora text-lg font-light tracking-wide text-offwhite sm:text-xl"
-                : "font-sora text-lg font-light tracking-wide text-grafite sm:text-xl"
+                ? "font-display text-lg font-light tracking-wide text-offwhite sm:text-xl"
+                : "font-display text-lg font-light tracking-wide text-grafite sm:text-xl"
             }
           >
             {text}
