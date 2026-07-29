@@ -3,7 +3,7 @@ import { CONTACT } from "@/lib/contact";
 
 export default function FinalCta() {
   return (
-    <section id="contato" className="section-dark py-24 sm:py-32">
+    <section id="contato" className="section-dark pt-24 pb-16 sm:pt-32 sm:pb-20">
       <div className="container-x flex flex-col items-center text-center">
         <FadeIn>
           <h2 className="max-w-2xl font-display text-3xl font-light leading-tight tracking-wide sm:text-5xl">

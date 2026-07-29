@@ -27,11 +27,6 @@ export default function Home() {
         />
         <PracticeAreas />
         <Testimonials />
-        <InlineCta
-          text="Está com uma dúvida jurídica? Fale direto com o escritório"
-          cta="Falar no WhatsApp"
-          tone="dark"
-        />
         <FinalCta />
       </main>
       <Footer />

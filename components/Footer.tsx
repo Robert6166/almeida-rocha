@@ -27,7 +27,7 @@ const FOOTER_COLUMNS = [
 
 export default function Footer() {
   return (
-    <footer className="section-dark border-t border-white/10 pt-16 pb-10">
+    <footer className="section-dark border-t border-white/10 pt-12 pb-10">
       <div className="container-x">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
