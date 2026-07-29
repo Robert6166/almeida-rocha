@@ -32,8 +32,8 @@ export default function Testimonials() {
 
         <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {TESTIMONIALS.map((testimonial, index) => (
-            <FadeIn key={testimonial.quote} delay={index * 100} variant="scale">
-              <figure className="clip-corner-lg flex h-full flex-col justify-between border border-white/10 bg-white/[0.03] p-8">
+            <FadeIn key={testimonial.quote} delay={index * 90} variant="scale">
+              <figure className="clip-corner-lg hover-lift flex h-full flex-col justify-between border border-white/10 bg-white/[0.03] p-8 hover:border-dourado/25 hover:bg-white/[0.05]">
                 <svg
                   className="h-7 w-7 text-dourado/60"
                   fill="currentColor"

@@ -6,9 +6,15 @@ interface FadeInProps {
   children: React.ReactNode;
   className?: string;
   delay?: number;
-  as?: "div" | "li";
-  variant?: "up" | "scale";
+  as?: "div" | "li" | "span";
+  variant?: "up" | "scale" | "pop";
 }
+
+const VARIANTS = {
+  up: { base: "reveal", visible: "reveal-visible" },
+  scale: { base: "reveal-scale", visible: "reveal-scale-visible" },
+  pop: { base: "reveal-pop", visible: "reveal-pop-visible" },
+} as const;
 
 export default function FadeIn({
   children,
@@ -19,8 +25,7 @@ export default function FadeIn({
 }: FadeInProps) {
   const { ref, isInView } = useInView<HTMLDivElement>({ threshold: 0.15 });
   const Tag = as as any;
-  const base = variant === "scale" ? "reveal-scale" : "reveal";
-  const visible = variant === "scale" ? "reveal-scale-visible" : "reveal-visible";
+  const { base, visible } = VARIANTS[variant];
 
   return (
     <Tag

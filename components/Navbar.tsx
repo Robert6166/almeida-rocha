@@ -39,7 +39,7 @@ export default function Navbar() {
 
         <a
           href="#contato"
-          className="clip-corner hidden shrink-0 bg-dourado px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-grafite transition-colors duration-300 hover:bg-offwhite md:inline-flex"
+          className="clip-corner hidden shrink-0 bg-dourado px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-grafite transition-[color,background-color,transform] duration-300 will-change-transform hover:bg-offwhite hover:scale-[1.03] active:scale-[0.97] md:inline-flex"
         >
           Fale com um advogado
         </a>

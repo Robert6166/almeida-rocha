@@ -60,15 +60,15 @@ export default function PracticeAreas() {
 
         <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {AREAS.map((area, index) => (
-            <FadeIn key={area.title} delay={index * 100} variant="scale">
-              <div className="clip-corner-lg group h-full overflow-hidden border border-grafite/10 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
-                <div className="relative aspect-[4/3] overflow-hidden">
+            <FadeIn key={area.title} delay={index * 90} variant="scale">
+              <div className="clip-corner-lg hover-lift group h-full overflow-hidden border border-grafite/10 bg-white shadow-sm hover:shadow-xl">
+                <div className="img-zoom relative aspect-[4/3]">
                   <Image
                     src={area.image}
                     alt={area.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-grafite/80 via-grafite/10 to-transparent" />
                   <span className="absolute bottom-4 left-4 flex h-14 w-14 items-center justify-center rounded-full border border-dourado/40 bg-grafite/60 backdrop-blur-sm">

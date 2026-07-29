@@ -4,6 +4,7 @@ import Image from "next/image";
 import FadeIn from "@/components/FadeIn";
 import { WordReveal } from "@/components/WordReveal";
 import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
+import { useParallax } from "@/hooks/useParallax";
 import { CONTACT } from "@/lib/contact";
 
 const STATS = [
@@ -26,12 +27,14 @@ function Stat({ value, suffix, label }: (typeof STATS)[number]) {
 }
 
 export default function Hero() {
+  const bgRef = useParallax<HTMLDivElement>(6);
+
   return (
     <section
       id="inicio"
       className="section-dark relative flex min-h-screen items-center overflow-hidden pt-32 pb-20"
     >
-      <div className="absolute inset-0">
+      <div ref={bgRef} className="absolute -top-[6%] left-0 right-0 h-[112%]">
         {/* Mobile */}
         <Image
           src="/images/hero/hero-mobile.png"
@@ -71,7 +74,7 @@ export default function Hero() {
 
       <div className="container-x relative">
         <div className="max-w-3xl">
-          <FadeIn>
+          <FadeIn variant="pop">
             <p className="eyebrow mb-6">Advocacia Cívil · Trabalhista · Família</p>
           </FadeIn>
 
@@ -100,13 +103,13 @@ export default function Hero() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={400}>
-            <div className="mt-14 flex flex-wrap gap-10 border-t border-white/10 pt-8 sm:gap-14">
-              {STATS.map((stat) => (
-                <Stat key={stat.label} {...stat} />
-              ))}
-            </div>
-          </FadeIn>
+          <div className="mt-14 flex flex-wrap gap-10 border-t border-white/10 pt-8 sm:gap-14">
+            {STATS.map((stat, i) => (
+              <FadeIn key={stat.label} variant="pop" delay={400 + i * 90}>
+                <Stat {...stat} />
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </div>
     </section>
