@@ -20,11 +20,6 @@ export default function Home() {
           tone="dark"
         />
         <AboutSticky />
-        <InlineCta
-          text="Atendimento rápido e sem burocracia"
-          cta="Chamar agora"
-          tone="light"
-        />
         <PracticeAreas />
         <Testimonials />
         <FinalCta />
